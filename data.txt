@@ -1,0 +1,2 @@
+Preator 25;Nike;40;40;1000000.0
+Puma feature z1.1;Puma;39;23;500000.0
